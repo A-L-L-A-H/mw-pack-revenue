@@ -1,0 +1,11 @@
+node_modules
+.bun-cache
+.scratch-archive
+.git
+.next
+dist
+.eslintcache
+.wrangler
+test-results
+tests/fixtures
+*.log
