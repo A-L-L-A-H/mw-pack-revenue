@@ -1,0 +1,18 @@
+{
+  "name": "@moonwitness/pack-revenue",
+  "version": "1.0.0-rc.1",
+  "description": "Revenue & Sales addon pack for MoonWitness ORM",
+  "type": "module",
+  "private": false,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun --filter '*' build",
+    "test": "bun --filter '*' test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "~5.7.3"
+  }
+}
